@@ -1,6 +1,10 @@
 command_id: 740.4C0.22A0F3|fc=1
 test_cases:
 - expected_values:
+    GRANDCHEROKEE_TP_RR_740: 31.84
+    GRANDCHEROKEE_TT_RR_740: 21
+  response: 4C00862A0F350470183DC
+- expected_values:
     GRANDCHEROKEE_TP_RR_740: 31.044
     GRANDCHEROKEE_TT_RR_740: 9
   response: |-
