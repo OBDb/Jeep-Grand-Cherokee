@@ -4,8 +4,8 @@ test_cases:
     GRANDCHEROKEE_CHG_AIR_T: 64.6
   response: '7E80462125052'
 - expected_values:
-    GRANDCHEROKEE_CHG_AIR_T: 93.4
-  response: '7E80462125062'
+    GRANDCHEROKEE_CHG_AIR_T: 138.4
+  response: 7E8046212507B
 - expected_values:
     GRANDCHEROKEE_CHG_AIR_T: 93.4
   response: |-
