@@ -1,8 +1,8 @@
 command_id: 7E1.7E9.225043
 test_cases:
 - expected_values:
-    GRANDCHEROKEE_ATF_T_7E1: 15
-  response: '7E90462504337'
+    GRANDCHEROKEE_ATF_T_7E1: 12
+  response: '7E90462504334'
 - expected_values:
     GRANDCHEROKEE_ATF_T_7E1: 104
   response: '7E90462504390'
