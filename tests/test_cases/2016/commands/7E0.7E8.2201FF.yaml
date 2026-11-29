@@ -4,5 +4,5 @@ test_cases:
     GRANDCHEROKEE_IAT_01FF: 10
   response: 7E8056201FF004A
 - expected_values:
-    GRANDCHEROKEE_IAT_01FF: 56
-  response: 7E8056201FF0078
+    GRANDCHEROKEE_IAT_01FF: 57
+  response: 7E8056201FF0079
