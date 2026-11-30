@@ -12,3 +12,12 @@ test_cases:
 - expected_values:
     GRANDCHEROKEE_ODO: 94461.952
   response: 7E80562043B2D0B
+- expected_values:
+    GRANDCHEROKEE_ODO: 94470.144
+  response: 7E80562043B2D0C
+- expected_values:
+    GRANDCHEROKEE_ODO: 94478.336
+  response: 7E80562043B2D0D
+- expected_values:
+    GRANDCHEROKEE_ODO: 94486.528
+  response: 7E80562043B2D0E
