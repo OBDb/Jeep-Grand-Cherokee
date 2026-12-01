@@ -1,0 +1,5 @@
+command_id: DAC7.C7.220127|f=2020-
+test_cases:
+- expected_values:
+    GRANDCHEROKEE_TID_RR: 1075148210
+  response: 18DAF1C707620127401575B2
