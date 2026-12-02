@@ -4,6 +4,11 @@ test_cases:
     TP: 11.37255
   response: 18DAF1100341111D
 - expected_values:
+    TP: 14.5098
+  response: |-
+    18DAF11003411125
+    18DAF110056201A90F21
+- expected_values:
     TP: 21.17647
   response: |-
     18DAF11003411136
@@ -16,3 +21,8 @@ test_cases:
   response: |-
     18DAF1100341114E
     18DAF11005626C0C0000
+- expected_values:
+    TP: 31.76471
+  response: |-
+    18DAF11003411151
+    18DAF11005626C0B0000

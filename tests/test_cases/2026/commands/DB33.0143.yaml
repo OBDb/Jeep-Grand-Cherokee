@@ -14,5 +14,13 @@ test_cases:
     18DAF1100441430085
     18DAF11005626C0B0000
 - expected_values:
+    LOAD_ABS: 64.70588
+  response: 18DAF11004414300A5
+- expected_values:
     LOAD_ABS: 84.31373
   response: 18DAF11004414300D7
+- expected_values:
+    LOAD_ABS: 87.84314
+  response: |-
+    18DAF11004414300E0
+    18DAF11005626C0D0000
