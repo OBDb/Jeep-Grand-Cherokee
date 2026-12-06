@@ -2773,6 +2773,20 @@ test_cases:
     7E803414A1B
     7E8046202279D
 - expected_values:
+    VSS: 66
+  response: |-
+    7E803410D47
+    7E804410C1658
+    7E803410D46
+    7E803410B14
+    7E804410C15B4
+    7E803410D44
+    7E803410F3F
+    7E804411F00BD
+    7E804410C14FC
+    7E803410D42
+    7E803412F8E
+- expected_values:
     VSS: 72
   response: |-
     7E803410D48
