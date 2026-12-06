@@ -327,7 +327,7 @@
   "signals": [
     {"id": "GRANDCHEROKEE_THROTTLE_INLET_P", "path": "Engine", "fmt": { "len": 16, "max": 409.5937, "div": 160, "unit": "kilopascal" }, "name": "Throttle inlet pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1250"}, "freq": 5, "dbgfilter": { "to": 2015, "years": [2017, 2019], "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1250"}, "freq": 5, "dbgfilter": { "to": 2015, "years": [2019], "from": 2022 },
   "signals": [
     {"id": "GRANDCHEROKEE_CHG_AIR_T", "path": "Battery", "fmt": { "len": 8, "max": 376, "min": -83, "mul": 9, "div": 5, "add": -83, "unit": "fahrenheit" }, "name": "Charge air temperature"}
   ]},

@@ -322,6 +322,16 @@ test_cases:
     7E8024300
     7E8046202278E
 - expected_values:
+    ECT: 70
+  response: |-
+    7E80341056E
+    7E803410D61
+    7E803410B59
+    7E803410F3F
+    7E804410C18CC
+    7E803410D61
+    7E804411F00A2
+- expected_values:
     ECT: 71
   response: |-
     7E80341056F
@@ -543,6 +553,20 @@ test_cases:
     7E80441423875
     7E803414A0A
     7E804620227A3
+- expected_values:
+    ECT: 84
+  response: |-
+    7E80341057C
+    7E804410C1CE8
+    7E803410D4D
+    7E803410B31
+    7E804410C1928
+    7E803410D4C
+    7E803410F3E
+    7E804411F00F7
+    7E804410C1774
+    7E803410D4B
+    7E803412F8E
 - expected_values:
     ECT: 85
   response: |-
@@ -1672,6 +1696,21 @@ test_cases:
     7E8044142391F
     7E803414A0A
     7E80462022798
+- expected_values:
+    ECT: 88
+  response: |-
+    7E803410580
+    7E803410B5A
+    7E804410C1BAC
+    7E803410D57
+    7E803410F3D
+    7E803410580
+    7E804410C1BA8
+    7E803410D57
+    7E804411F01CF
+    7E803412F89
+    7E804410C1BB4
+    7E803410D57
 - expected_values:
     ECT: 88
   response: |-
