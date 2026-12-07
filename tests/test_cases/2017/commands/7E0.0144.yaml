@@ -431,18 +431,6 @@ test_cases:
   response: |-
     7E80441448000
     7E803410680
-    7E803410D00
-    7E803410F59
-    7E803412F28
-    7E80441310380
-    7E804414232C9
-    7E803414A0A
-    7E80462022774
-- expected_values:
-    EQ_RAT: 1
-  response: |-
-    7E80441448000
-    7E803410680
     7E803410D23
     7E803410F56
     7E803412F3D
@@ -664,6 +652,18 @@ test_cases:
     7E80441423668
     7E803414A0A
     7E80462022784
+- expected_values:
+    EQ_RAT: 1
+  response: |-
+    7E80441448000
+    7E803410B5E
+    7E804410C1C94
+    7E803410D54
+    7E803410F41
+    7E804411F0409
+    7E804410C1ADC
+    7E803410D54
+    7E803412F70
 - expected_values:
     EQ_RAT: 1
   response: |-
