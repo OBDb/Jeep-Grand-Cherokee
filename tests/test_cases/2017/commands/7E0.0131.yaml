@@ -292,6 +292,29 @@ test_cases:
     7E803410D0C
     7E804411F070F
 - expected_values:
+    CLR_DIST: 57
+  response: |-
+    7E80441310039
+    7E804410C1C24
+    7E803410D4A
+    7E804411F0400
+- expected_values:
+    CLR_DIST: 58
+  response: |-
+    7E8044131003A
+    7E803410D00
+    7E803410B1D
+    7E804410C0984
+    7E803410D00
+    7E803410F43
+    7E80341057B
+    7E804410C09A0
+    7E803410D00
+    7E804411F0434
+    7E803412F6D
+    7E804410C0990
+    7E803410D00
+- expected_values:
     CLR_DIST: 393
   response: |-
     7E80441310189
