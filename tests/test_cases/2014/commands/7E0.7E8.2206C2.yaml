@@ -24,3 +24,6 @@ test_cases:
 - expected_values:
     GRANDCHEROKEE_INT_CAM_1_OFFSET: -3.9
   response: 7E8056206C2FFD9
+- expected_values:
+    GRANDCHEROKEE_INT_CAM_1_OFFSET: -2.3
+  response: 7E8056206C2FFE9
