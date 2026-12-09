@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22040F
+test_cases:
+- expected_values:
+    GRANDCHEROKEE_FLI_7E0: 25.596
+  response: 7E80562040F002D
+- expected_values:
+    GRANDCHEROKEE_FLI_7E0: 26.1648
+  response: 7E80562040F002E
