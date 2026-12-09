@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22114B
+test_cases:
+- expected_values:
+    GRANDCHEROKEE_ACCEL_PEDAL_POS: 8.23529
+  response: 7E80462114B15
+- expected_values:
+    GRANDCHEROKEE_ACCEL_PEDAL_POS: 43.13725
+  response: 7E80462114B6E
