@@ -1,8 +1,14 @@
 command_id: 7E0.7E8.220198
 test_cases:
 - expected_values:
+    GRANDCHEROKEE_ENG_TEMEPRATURE: -271.54
+  response: '7E8056201980010'
+- expected_values:
     GRANDCHEROKEE_ENG_TEMEPRATURE: -271.34
   response: '7E8056201980012'
 - expected_values:
     GRANDCHEROKEE_ENG_TEMEPRATURE: 547.86
   response: '7E8056201982012'
+- expected_values:
+    GRANDCHEROKEE_ENG_TEMEPRATURE: 548.06
+  response: '7E8056201982014'
