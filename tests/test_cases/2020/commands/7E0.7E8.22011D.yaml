@@ -4,8 +4,5 @@ test_cases:
     GRANDCHEROKEE_ECT: 35
   response: 7E80462011D63
 - expected_values:
-    GRANDCHEROKEE_ECT: 39
-  response: 7E80462011D67
-- expected_values:
-    GRANDCHEROKEE_ECT: 44
-  response: 7E80462011D6C
+    GRANDCHEROKEE_ECT: 86
+  response: 7E80462011D96
