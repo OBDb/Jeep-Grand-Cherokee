@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22011D
+test_cases:
+- expected_values:
+    GRANDCHEROKEE_ECT: 56
+  response: 7E80462011D78
+- expected_values:
+    GRANDCHEROKEE_ECT: 58
+  response: 7E80462011D7A
+- expected_values:
+    GRANDCHEROKEE_ECT: 59
+  response: 7E80462011D7B
+- expected_values:
+    GRANDCHEROKEE_ECT: 61
+  response: 7E80462011D7D
+- expected_values:
+    GRANDCHEROKEE_ECT: 63
+  response: 7E80462011D7F
+- expected_values:
+    GRANDCHEROKEE_ECT: 64
+  response: 7E80462011D80
