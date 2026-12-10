@@ -6,5 +6,10 @@ test_cases:
 - expected_values:
     GRANDCHEROKEE_LOW_SIDE_ECT: null
   response: |-
+    7E82400000000000000
+    7E8046212C900
+- expected_values:
+    GRANDCHEROKEE_LOW_SIDE_ECT: null
+  response: |-
     7E824091740233FD540
     7E8046212C900

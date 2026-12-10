@@ -1875,6 +1875,11 @@ test_cases:
     VSS: 29
   response: |-
     7E803410D1D
+    7E804411F00FD
+- expected_values:
+    VSS: 29
+  response: |-
+    7E803410D1D
     7E80641010007E500
     7E803410D1D
     7E8044131018A
