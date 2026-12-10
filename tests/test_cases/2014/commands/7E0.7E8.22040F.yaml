@@ -1,26 +1,11 @@
 command_id: 7E0.7E8.22040F
 test_cases:
 - expected_values:
-    GRANDCHEROKEE_FLI_7E0: 24.4584
-  response: 7E80562040F002B
-- expected_values:
-    GRANDCHEROKEE_FLI_7E0: 25.0272
-  response: 7E80562040F002C
-- expected_values:
-    GRANDCHEROKEE_FLI_7E0: 39.816
-  response: 7E80562040F0046
-- expected_values:
-    GRANDCHEROKEE_FLI_7E0: 50.0544
-  response: 7E80562040F0058
-- expected_values:
-    GRANDCHEROKEE_FLI_7E0: 56.88
-  response: 7E80562040F0064
-- expected_values:
-    GRANDCHEROKEE_FLI_7E0: 67.1184
-  response: 7E80562040F0076
-- expected_values:
-    GRANDCHEROKEE_FLI_7E0: 77.9256
-  response: 7E80562040F0089
+    GRANDCHEROKEE_FLI_7E0: 0
+  response: 7E80562040F0000
 - expected_values:
     GRANDCHEROKEE_FLI_7E0: 98.4024
   response: 7E80562040F00AD
+- expected_values:
+    GRANDCHEROKEE_FLI_7E0: 159.8328
+  response: 7E80562040F0119

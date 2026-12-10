@@ -4,5 +4,8 @@ test_cases:
     GRANDCHEROKEE_ENG_TEMEPRATURE: -271.34
   response: '7E8056201980012'
 - expected_values:
+    GRANDCHEROKEE_ENG_TEMEPRATURE: 546.26
+  response: '7E8056201982002'
+- expected_values:
     GRANDCHEROKEE_ENG_TEMEPRATURE: 547.86
   response: '7E8056201982012'
