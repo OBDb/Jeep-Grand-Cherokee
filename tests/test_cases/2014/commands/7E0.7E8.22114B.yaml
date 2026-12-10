@@ -13,6 +13,9 @@ test_cases:
     GRANDCHEROKEE_ACCEL_PEDAL_POS: 16.86275
   response: 7E80462114B2B
 - expected_values:
+    GRANDCHEROKEE_ACCEL_PEDAL_POS: 17.64706
+  response: 7E80462114B2D
+- expected_values:
     GRANDCHEROKEE_ACCEL_PEDAL_POS: 22.7451
   response: 7E80462114B3A
 - expected_values:
@@ -21,3 +24,6 @@ test_cases:
 - expected_values:
     GRANDCHEROKEE_ACCEL_PEDAL_POS: 32.94118
   response: 7E80462114B54
+- expected_values:
+    GRANDCHEROKEE_ACCEL_PEDAL_POS: 54.90196
+  response: 7E80462114B8C
