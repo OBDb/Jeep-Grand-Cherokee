@@ -9,6 +9,11 @@ test_cases:
     7E803410675
     7E80341077B
 - expected_values:
+    SHRTFT1: -0.78125
+  response: |-
+    7E80341067F
+    7E80341067F
+- expected_values:
     SHRTFT1: 4.6875
   response: |-
     7E803410686
