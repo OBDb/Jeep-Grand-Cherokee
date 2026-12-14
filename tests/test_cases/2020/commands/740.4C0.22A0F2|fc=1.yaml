@@ -26,6 +26,10 @@ test_cases:
   response: 4C00862A0F24D3C2CC3DC
 - expected_values:
     GRANDCHEROKEE_TP_FR_740: 33.83
+    GRANDCHEROKEE_TT_FR_740: 28
+  response: 4C00862A0F2554E13C3DC
+- expected_values:
+    GRANDCHEROKEE_TP_FR_740: 33.83
     GRANDCHEROKEE_TT_FR_740: 30
   response: 4C00862A0F255501AC3DC
 - expected_values:
