@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.220329
+test_cases:
+- expected_values:
+    GRANDCHEROKEE_AC_HIGH_SIDE_P: 350
+  response: '7E80462032919'
+- expected_values:
+    GRANDCHEROKEE_AC_HIGH_SIDE_P: 1148
+  response: '7E80462032952'

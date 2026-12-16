@@ -1,0 +1,24 @@
+command_id: 7E0.7E8.2201AA
+test_cases:
+- expected_values:
+    GRANDCHEROKEE_KNOCK_SENS_2: 0.4004
+  response: 7E8056201AA1480
+- expected_values:
+    GRANDCHEROKEE_KNOCK_SENS_2: 0.42969
+  response: 7E8056201AA1600
+- expected_values:
+    GRANDCHEROKEE_KNOCK_SENS_2: 0.44434
+  response: 7E8056201AA16C0
+- expected_values:
+    GRANDCHEROKEE_KNOCK_SENS_2: 1.15724
+  response: 7E8056201AA3B40
+- expected_values:
+    GRANDCHEROKEE_KNOCK_SENS_2: 0.41016
+  response: |-
+    7E82407093FEF400E40
+    7E8056201AA1500
+- expected_values:
+    GRANDCHEROKEE_KNOCK_SENS_2: 0.51759
+  response: |-
+    7E82407093FEF400E40
+    7E8056201AA1A80
