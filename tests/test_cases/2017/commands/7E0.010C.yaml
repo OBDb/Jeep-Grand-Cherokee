@@ -12,6 +12,18 @@ test_cases:
     7E804410C0C94
     7E803410D0D
 - expected_values:
+    RPM: 1257
+  response: |-
+    7E804410C1460
+    7E803410B43
+    7E804410C13DC
+    7E803410D4F
+    7E803410F40
+    7E804411F0B84
+    7E804410C13A4
+    7E803410D4F
+    7E803412F30
+- expected_values:
     RPM: 1241
   response: |-
     7E804410C14C4
