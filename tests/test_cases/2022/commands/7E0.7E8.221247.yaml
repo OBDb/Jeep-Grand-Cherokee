@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221247
+test_cases:
+- expected_values:
+    GRANDCHEROKEE_THROTTLE_INLET_P: 94.44375
+  response: 7E8056212473B07
+- expected_values:
+    GRANDCHEROKEE_THROTTLE_INLET_P: 95.275
+  response: 7E8056212473B8C

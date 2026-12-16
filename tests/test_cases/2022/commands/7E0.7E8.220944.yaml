@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220944
+test_cases:
+- expected_values:
+    GRANDCHEROKEE_BRAKE_BOOSTER_P: 60.85
+  response: 7E80562094417C5
+- expected_values:
+    GRANDCHEROKEE_BRAKE_BOOSTER_P: 74.05
+  response: 7E8056209441CED
+- expected_values:
+    GRANDCHEROKEE_BRAKE_BOOSTER_P: 76.8
+  response: 7E8056209441E00

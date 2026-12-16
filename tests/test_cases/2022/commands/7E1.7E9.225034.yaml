@@ -1,0 +1,26 @@
+command_id: 7E1.7E9.225034
+test_cases:
+- expected_values:
+    GRANDCHEROKEE_MAIN_CYL_P: -40
+  response: '7E9056250340000'
+- expected_values:
+    GRANDCHEROKEE_MAIN_CYL_P: -38.4
+  response: '7E9056250340010'
+- expected_values:
+    GRANDCHEROKEE_MAIN_CYL_P: -25.9
+  response: 7E905625034008D
+- expected_values:
+    GRANDCHEROKEE_MAIN_CYL_P: -25.6
+  response: '7E9056250340090'
+- expected_values:
+    GRANDCHEROKEE_MAIN_CYL_P: -24.5
+  response: 7E905625034009B
+- expected_values:
+    GRANDCHEROKEE_MAIN_CYL_P: -23
+  response: 7E90562503400AA
+- expected_values:
+    GRANDCHEROKEE_MAIN_CYL_P: -22.8
+  response: 7E90562503400AC
+- expected_values:
+    GRANDCHEROKEE_MAIN_CYL_P: -21.2
+  response: 7E90562503400BC

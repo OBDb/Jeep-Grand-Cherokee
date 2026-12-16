@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220109
+test_cases:
+- expected_values:
+    GRANDCHEROKEE_BAROMETRIC_P: 94.4
+  response: 7E80562010901D8
+- expected_values:
+    GRANDCHEROKEE_BAROMETRIC_P: 94.6
+  response: 7E80562010901D9
+- expected_values:
+    GRANDCHEROKEE_BAROMETRIC_P: 94.8
+  response: 7E80562010901DA
+- expected_values:
+    GRANDCHEROKEE_BAROMETRIC_P: 95.2
+  response: 7E80562010901DC

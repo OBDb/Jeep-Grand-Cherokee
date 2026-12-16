@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220127
+test_cases:
+- expected_values:
+    GRANDCHEROKEE_AAT: 35.8
+  response: '7E80462012742'
+- expected_values:
+    GRANDCHEROKEE_AAT: 37.6
+  response: '7E80462012743'
+- expected_values:
+    GRANDCHEROKEE_AAT: 39.4
+  response: '7E80462012744'
