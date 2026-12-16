@@ -248,6 +248,14 @@ test_cases:
     7E8024300
     7E80462022775
 - expected_values:
+    FLI: 18.82353
+  response: |-
+    7E803412F30
+    7E803410F40
+    7E804410C133C
+    7E803410D4D
+    7E804411F0B86
+- expected_values:
     FLI: 20
   response: |-
     7E803412F33

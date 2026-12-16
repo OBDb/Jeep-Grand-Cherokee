@@ -230,17 +230,6 @@ test_cases:
     VSS: 0
   response: |-
     7E803410D00
-    7E80341067C
-    7E803410D00
-    7E803410F4F
-    7E804413102DA
-    7E80441423856
-    7E803414915
-    7E80462022771
-- expected_values:
-    VSS: 0
-  response: |-
-    7E803410D00
     7E80341067D
     7E803410B1F
     7E803410D00
@@ -2300,17 +2289,6 @@ test_cases:
     7E80641010007E500
     7E8046202279F
 - expected_values:
-    VSS: 44
-  response: |-
-    7E803410D2C
-    7E803410D2C
-    7E803410F46
-    7E803412F26
-    7E8044131037D
-    7E8044142392E
-    7E803414A17
-    7E80462022773
-- expected_values:
     VSS: 46
   response: |-
     7E803410D2D
@@ -2940,6 +2918,17 @@ test_cases:
     7E804414238D2
     7E803414A0A
     7E80462022797
+- expected_values:
+    VSS: 76
+  response: |-
+    7E803410D4C
+    7E804410C12F0
+    7E803410D4C
+    7E803410F41
+    7E804411F0B87
+    7E804410C1320
+    7E803410D4C
+    7E803412F30
 - expected_values:
     VSS: 78
   response: |-
