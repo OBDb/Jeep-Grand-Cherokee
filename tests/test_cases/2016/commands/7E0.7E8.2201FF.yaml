@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2201FF
 test_cases:
 - expected_values:
-    GRANDCHEROKEE_IAT_01FF: 10
-  response: 7E8056201FF004A
+    GRANDCHEROKEE_IAT_01FF: 9
+  response: 7E8056201FF0049
 - expected_values:
     GRANDCHEROKEE_IAT_01FF: 57
   response: 7E8056201FF0079
