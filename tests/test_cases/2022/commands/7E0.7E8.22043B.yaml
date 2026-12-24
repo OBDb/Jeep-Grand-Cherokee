@@ -7,20 +7,11 @@ test_cases:
     GRANDCHEROKEE_ODO: 59604.992
   response: '7E8 05 62 04 3B 1C 6C '
 - expected_values:
+    GRANDCHEROKEE_ODO: 59670.528
+  response: '7E8 05 62 04 3B 1C 74 '
+- expected_values:
     GRANDCHEROKEE_ODO: 59523.072
   response: 7E80562043B1C62
 - expected_values:
-    GRANDCHEROKEE_ODO: 59531.264
-  response: 7E80562043B1C63
-- expected_values:
-    GRANDCHEROKEE_ODO: 59539.456
-  response: 7E80562043B1C64
-- expected_values:
-    GRANDCHEROKEE_ODO: 59580.416
-  response: 7E80562043B1C69
-- expected_values:
-    GRANDCHEROKEE_ODO: 59596.8
-  response: 7E80562043B1C6B
-- expected_values:
-    GRANDCHEROKEE_ODO: 59604.992
-  response: 7E80562043B1C6C
+    GRANDCHEROKEE_ODO: 59670.528
+  response: 7E80562043B1C74

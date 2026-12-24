@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.220227
 test_cases:
 - expected_values:
-    GRANDCHEROKEE_FLI_INPUT: 73.72549
-  response: '7E8 04 62 02 27 BC '
+    GRANDCHEROKEE_FLI_INPUT: 69.01961
+  response: '7E8 04 62 02 27 B0 '
 - expected_values:
     GRANDCHEROKEE_FLI_INPUT: 74.11765
   response: '7E8 04 62 02 27 BD '
