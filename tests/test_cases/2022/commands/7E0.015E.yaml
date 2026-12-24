@@ -1,8 +1,14 @@
 command_id: 7E0.015E
 test_cases:
 - expected_values:
+    FUEL_RATE: 3.45
+  response: '7E8 04 41 5E 00 45 '
+- expected_values:
     FUEL_RATE: 3.95
   response: '7E8 04 41 5E 00 4F '
+- expected_values:
+    FUEL_RATE: 13.9
+  response: '7E8 04 41 5E 01 16 '
 - expected_values:
     FUEL_RATE: 0
   response: 7E804415E0000
