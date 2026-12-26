@@ -24,6 +24,26 @@ test_cases:
     7E803410D1E
     7E803412F6D
 - expected_values:
+    LOAD_ABS: 17.64706
+  response: |-
+    7E8044143002D
+    7E803410B19
+    7E804410C0974
+    7E803410D00
+    7E803410F3B
+    7E804411F07C1
+    7E804410C097C
+    7E803410D00
+    7E803412F4F
+- expected_values:
+    LOAD_ABS: 22.35294
+  response: |-
+    7E80441430039
+    7E803410F3D
+    7E804410C0958
+    7E803410D00
+    7E804411F0814
+- expected_values:
     LOAD_ABS: 34.90196
   response: |-
     7E80441430059
