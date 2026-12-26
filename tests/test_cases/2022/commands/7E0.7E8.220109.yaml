@@ -12,3 +12,15 @@ test_cases:
 - expected_values:
     GRANDCHEROKEE_BAROMETRIC_P: 95.2
   response: 7E80562010901DC
+- expected_values:
+    GRANDCHEROKEE_BAROMETRIC_P: 95.4
+  response: 7E80562010901DD
+- expected_values:
+    GRANDCHEROKEE_BAROMETRIC_P: 95.6
+  response: 7E80562010901DE
+- expected_values:
+    GRANDCHEROKEE_BAROMETRIC_P: 97.2
+  response: 7E80562010901E6
+- expected_values:
+    GRANDCHEROKEE_BAROMETRIC_P: 97.8
+  response: 7E80562010901E9

@@ -4,5 +4,11 @@ test_cases:
     GRANDCHEROKEE_ATF_T: 25
   response: 7E9066204FE413F3F
 - expected_values:
-    GRANDCHEROKEE_ATF_T: 55
-  response: 7E9066204FE5F5F5F
+    GRANDCHEROKEE_ATF_T: 81
+  response: 7E9066204FE797979
+- expected_values:
+    GRANDCHEROKEE_ATF_T: 81
+  response: 7E9066204FE79797A
+- expected_values:
+    GRANDCHEROKEE_ATF_T: 81
+  response: 7E9066204FE797A7A
