@@ -1,0 +1,8 @@
+command_id: 7E0.0108
+test_cases:
+- expected_values:
+    SHRTFT2: -10.15625
+  response: '7E803410873'
+- expected_values:
+    SHRTFT2: 17.1875
+  response: '7E803410896'
