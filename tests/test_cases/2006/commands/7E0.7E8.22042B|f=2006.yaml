@@ -1,0 +1,9 @@
+# Synthetic decoding examples.
+command_id: 7E0.7E8.22042B|f=2006
+test_cases:
+- expected_values:
+    GRANDCHEROKEE_OIL_P_RAW: 30
+  response: '7E80462042B1E'
+- expected_values:
+    GRANDCHEROKEE_OIL_P_RAW: 128
+  response: '7E80462042B80'
