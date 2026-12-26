@@ -4,6 +4,9 @@ test_cases:
     VPWR: 13.109
   response: '7E80441423335'
 - expected_values:
+    VPWR: 14.592
+  response: '7E80441423900'
+- expected_values:
     VPWR: 14.839
   response: 7E804414239F7
 - expected_values:
