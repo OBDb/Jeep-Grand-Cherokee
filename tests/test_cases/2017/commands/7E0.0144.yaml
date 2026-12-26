@@ -283,18 +283,6 @@ test_cases:
     EQ_RAT: 1
   response: |-
     7E80441448000
-    7E80341067E
-    7E803410D14
-    7E803410F45
-    7E803412F3D
-    7E8044131034F
-    7E8044142390F
-    7E803414A15
-    7E8046202277C
-- expected_values:
-    EQ_RAT: 1
-  response: |-
-    7E80441448000
     7E80341067F
     7E803410B42
     7E803410D50
@@ -388,19 +376,6 @@ test_cases:
     7E804414238A3
     7E803414A0A
     7E804620227C8
-- expected_values:
-    EQ_RAT: 1
-  response: |-
-    7E80441448000
-    7E803410680
-    7E803410B1E
-    7E803410D1C
-    7E803410F3B
-    7E803412F8C
-    7E80441310018
-    7E8044142394D
-    7E803414A0A
-    7E8046202279B
 - expected_values:
     EQ_RAT: 1
   response: |-
@@ -607,19 +582,6 @@ test_cases:
     EQ_RAT: 1
   response: |-
     7E80441448000
-    7E803410691
-    7E803410B34
-    7E803410D2F
-    7E803410F3C
-    7E803412F87
-    7E80441310019
-    7E8044142393E
-    7E803414A22
-    7E80462022799
-- expected_values:
-    EQ_RAT: 1
-  response: |-
-    7E80441448000
     7E803410B1A
     7E803410F4C
     7E804410C0F50
@@ -644,6 +606,18 @@ test_cases:
     EQ_RAT: 1
   response: |-
     7E80441448000
+    7E803410B1F
+    7E804410C0978
+    7E803410D00
+    7E803410F3D
+    7E804411F0814
+    7E804410C097C
+    7E803410D00
+    7E803412F4F
+- expected_values:
+    EQ_RAT: 1
+  response: |-
+    7E80441448000
     7E803410B42
     7E803410D04
     7E803410F5F
@@ -664,6 +638,19 @@ test_cases:
     7E804410C1ADC
     7E803410D54
     7E803412F70
+- expected_values:
+    EQ_RAT: 1
+  response: |-
+    7E80441448000
+    7E803410D00
+    7E803410F3B
+    7E803410582
+    7E804410C0954
+    7E803410D00
+    7E804411F07C3
+    7E803412F4F
+    7E804410C0964
+    7E803410D00
 - expected_values:
     EQ_RAT: 1
   response: |-
