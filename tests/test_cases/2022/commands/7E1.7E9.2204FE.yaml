@@ -1,6 +1,9 @@
 command_id: 7E1.7E9.2204FE
 test_cases:
 - expected_values:
+    GRANDCHEROKEE_ATF_T: 84
+  response: "2204FE\n7E9 06 62 04 FE 7C 7C 7C "
+- expected_values:
     GRANDCHEROKEE_ATF_T: 25
   response: 7E9066204FE413F3F
 - expected_values:
