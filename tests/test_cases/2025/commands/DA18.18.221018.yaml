@@ -1,11 +1,14 @@
 command_id: DA18.18.221018
 test_cases:
 - expected_values:
+    GRANDCHEROKEE_TCM_TORQUE: -51
+  response: 18DAF1180562101801C1
+- expected_values:
     GRANDCHEROKEE_TCM_TORQUE: 11
   response: 18DAF1180562101801FF
 - expected_values:
-    GRANDCHEROKEE_TCM_TORQUE: 18
-  response: 18DAF118056210180206
+    GRANDCHEROKEE_TCM_TORQUE: 17
+  response: 18DAF118056210180205
 - expected_values:
     GRANDCHEROKEE_TCM_TORQUE: 274
   response: 18DAF118056210180306
