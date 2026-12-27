@@ -7,6 +7,9 @@ test_cases:
     FUEL_RATE: 3.95
   response: '7E8 04 41 5E 00 4F '
 - expected_values:
+    FUEL_RATE: 10.2
+  response: '7E8 04 41 5E 00 CC '
+- expected_values:
     FUEL_RATE: 13.9
   response: '7E8 04 41 5E 01 16 '
 - expected_values:

@@ -12,6 +12,7 @@ supported_commands_by_ecu:
   "7DF":
   - 7DF.0104
   - 7DF.0105
+  - 7DF.0108
   - 7DF.010C
   - 7DF.010D
   - 7DF.0131
@@ -266,6 +267,9 @@ unsupported_commands_by_ecu:
   - 6B4.694.22D410
   "742":
   - 742.22A022
+  "7DF":
+  - 7DF.0142
+  - 7DF.0147
   "7E0":
   - 7E0.7E8.2117:GRANDCHEROKEE_LINE_P,GRANDCHEROKEE_LINE_P_DUTY
   - 7E0.7E8.2118:GRANDCHEROKEE_ATF_T_V_2
