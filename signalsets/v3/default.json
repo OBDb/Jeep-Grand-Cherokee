@@ -316,9 +316,9 @@
   "signals": [
     {"id": "GRANDCHEROKEE_FLI_7E0", "path": "Fuel", "fmt": { "len": 16, "max": 18637, "min": -18638, "mul": 711, "div": 1250, "sign": true, "unit": "liters" }, "name": "Fuel level"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "042B"}, "freq": 15, "filter": { "years": [2006] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "042B"}, "freq": 1, "filter": { "from": 2005, "to": 2010 },
   "signals": [
-    {"id": "GRANDCHEROKEE_OIL_P_RAW", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Oil pressure, raw count"}
+    {"id": "GRANDCHEROKEE_EOP_RAW", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Engine oil pressure, raw count"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "043B"}, "freq": 5, "dbgfilter": { "to": 2010, "years": [2012, 2013, 2019], "from": 2023 },
   "signals": [
