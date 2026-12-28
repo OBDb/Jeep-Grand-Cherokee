@@ -29,5 +29,10 @@ test_cases:
     7E80341112D
     7E80341097A
 - expected_values:
+    TP: 18.03922
+  response: |-
+    7E80341112E
+    7E8044118856C
+- expected_values:
     TP: 51.76471
   response: '7E803411184'
