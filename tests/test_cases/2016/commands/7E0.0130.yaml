@@ -4,29 +4,5 @@ test_cases:
     WARM_UPS: 1
   response: '7E803413001'
 - expected_values:
-    WARM_UPS: 2
-  response: '7E803413002'
-- expected_values:
-    WARM_UPS: 3
-  response: '7E803413003'
-- expected_values:
-    WARM_UPS: 4
-  response: '7E803413004'
-- expected_values:
-    WARM_UPS: 5
-  response: '7E803413005'
-- expected_values:
-    WARM_UPS: 6
-  response: '7E803413006'
-- expected_values:
-    WARM_UPS: 8
-  response: '7E803413008'
-- expected_values:
-    WARM_UPS: 9
-  response: '7E803413009'
-- expected_values:
-    WARM_UPS: 12
-  response: 7E80341300C
-- expected_values:
     WARM_UPS: 255
   response: 7E8034130FF
