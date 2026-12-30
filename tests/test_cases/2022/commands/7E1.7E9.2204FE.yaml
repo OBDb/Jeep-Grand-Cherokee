@@ -4,8 +4,8 @@ test_cases:
     GRANDCHEROKEE_ATF_T: 84
   response: "2204FE\n7E9 06 62 04 FE 7C 7C 7C "
 - expected_values:
-    GRANDCHEROKEE_ATF_T: 8
-  response: 7E9066204FE302F2F
+    GRANDCHEROKEE_ATF_T: 4
+  response: 7E9066204FE2C2B2A
 - expected_values:
     GRANDCHEROKEE_ATF_T: 88
   response: 7E9066204FE808180
