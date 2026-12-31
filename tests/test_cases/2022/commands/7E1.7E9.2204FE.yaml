@@ -5,7 +5,7 @@ test_cases:
   response: "2204FE\n7E9 06 62 04 FE 7C 7C 7C "
 - expected_values:
     GRANDCHEROKEE_ATF_T: 4
-  response: 7E9066204FE2C2B2A
+  response: 7E9066204FE2C2A2A
 - expected_values:
     GRANDCHEROKEE_ATF_T: 88
   response: 7E9066204FE808180
